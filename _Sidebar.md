@@ -1,3 +1,7 @@
+### 🛠️ 기술 스택
+- [[Frontend]]
+- [[Backend]]
+
 <details>
 <summary>📅 회의록</summary>
 
@@ -10,7 +14,3 @@
 - [[2026-03-09 회의록]]
 
 </details>
-
-### 🛠️ 기술 스택
-- [[Frontend]]
-- [[Backend]]
