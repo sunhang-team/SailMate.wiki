@@ -4,14 +4,13 @@
 #### - [[Tech Sharing]]
 #### - [[Troubleshooting]]
 #### - [[Project Documentation]]
-
-
 #### 🛠️ 기술 스택
 - [[Frontend]]
 - [[Backend]]
 <details>
 <summary>📅 회의록</summary>
 
+- [[2026-04-06-멘토링]]
 - [[2026-04-02-멘토링]]
 - [[2026-03-30-멘토링]]
 - [[2026-03-26-멘토링]]
