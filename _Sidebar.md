@@ -3,7 +3,8 @@
 #### [[Team Rules]]
 #### [[Tech Sharing]]
 #### [[Troubleshooting]]
-#### [[Project Documentation]]
+ #### [[Project Documentation]]
+  - [[데이터 페칭 전략: Fetch + Axios + TanStack Query]]
 #### 🛠️ 기술 스택
 - [[Frontend]]
 - [[Backend]]
