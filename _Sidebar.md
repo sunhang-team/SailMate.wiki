@@ -3,6 +3,7 @@
 #### [[Team Rules]]
 #### [[Tech Sharing]]
 #### [[Troubleshooting]]
+  - [[Link Prefetch 리다이렉트 캐싱 버그]]
  #### [[Project Documentation]]
   - [[데이터 페칭 전략: Fetch + Axios + TanStack Query]]
   - [[인증 아키텍처: BFF 패턴 및 토큰 관리]]
