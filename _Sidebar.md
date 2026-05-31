@@ -1,16 +1,13 @@
-#### [[Project Introduction]]
-#### [[Team Introduction]]
-#### [[Team Rules]]
-#### [[Tech Sharing]]
-#### [[Troubleshooting]]
+#### [Tech Sharing]
+- [권진 - 완성도의 회의 기능은 어떻게 만들어졌을까?](https://kwon-jin2-development.tistory.com/40)
+- [권진 - 페어프로그래밍으로 만든 GatheringCard](https://kwon-jin2-development.tistory.com/37)
+#### [Troubleshooting]
 - [[Link Prefetch 리다이렉트 캐싱 버그]]
 - [[마이페이지 탭 전환 시 에러 전파 버그]]
-#### [[Project Documentation]]
+#### [Project Documentation]
 - [[데이터 페칭 전략: Fetch + Axios + TanStack Query]]
 - [[인증 아키텍처: BFF 패턴 및 토큰 관리]]
-#### 🛠️ 기술 스택
-- [[Frontend]]
-- [[Backend]]
+
 <details>
 <summary>📅 회의록</summary>
 
