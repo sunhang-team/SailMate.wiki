@@ -7,10 +7,10 @@
 #### [Project Documentation]
 - [[데이터 페칭 전략: Fetch + Axios + TanStack Query]]
 - [[인증 아키텍처: BFF 패턴 및 토큰 관리]]
-
 <details>
 <summary>📅 회의록</summary>
 
+- [[2026-06-01-회의록]]
 - [[2026-05-25-회의록]]
 - [[2026-05-19-회의록]]
 - [[2026-05-15-회의록]]
